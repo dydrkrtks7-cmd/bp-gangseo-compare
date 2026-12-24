@@ -3,4 +3,3 @@ Allow: /
 
 Sitemap: https://gongdeok-massage-note.mapo-shirts-connect.xyz/sitemap.xml
 Sitemap: https://gongdeok-massage-note.mapo-shirts-connect.xyz/sitemap-pages.xml
-

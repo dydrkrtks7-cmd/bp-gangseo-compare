@@ -3,191 +3,733 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>글 목록 · 강서 화곡 셔츠룸 비교 안내</title>
-  <meta name="description" content="강서 화곡 셔츠룸 비교 안내에 올라온 글 목록입니다.">
+  <title>글 목록 · 동네 카페에서 작업하기</title>
+  <meta name="description" content="동네 카페에서 작업하기에 올라온 글 목록입니다.">
   <link rel="canonical" href="https://gongdeok-massage-note.mapo-shirts-connect.xyz/posts.html">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <style>
- :root {
- --font-primary: 'Apple SD Gothic Neo', -apple-system, BlinkMacSystemFont, system-ui, Roboto, sans-serif;
- --color-bg: #0a0a0a;
- --color-text: #f5f5f7;
- --color-text-muted: #86868b;
- --color-accent: #d4af37;
- --color-border: rgba(255, 255, 255, 0.1);
- --spacing-unit: 24px;
- --border-radius: 12px;
- }
-
- * {
- box-sizing: border-box;
+ /* ======================================
+ RESET & BASE
+ ====================================== */
+ *,
+ *::before,
+ *::after {
  margin: 0;
  padding: 0;
+ box-sizing: border-box;
+ }
+
+ html {
+ font-size: 16px;
+ -webkit-font-smoothing: antialiased;
+ -moz-osx-font-smoothing: grayscale;
+ scroll-behavior: smooth;
  }
 
  body {
- font-family: var(--font-primary);
- background-color: var(--color-bg);
- color: var(--color-text);
- line-height: 1.6;
- -webkit-font-smoothing: antialiased;
- }
-
- .container {
- max-width: 960px;
- margin: 0 auto;
- padding: 0 var(--spacing-unit);
- }
-
- /* Navigation */
- nav {
- border-bottom: 1px solid var(--color-border);
- padding: var(--spacing-unit) 0;
- margin-bottom: calc(var(--spacing-unit) * 2);
- }
-
- nav .container {
- display: flex;
- justify-content: space-between;
- align-items: center;
- }
-
- nav .logo {
- font-weight: 700;
- font-size: 1.2rem;
- color: var(--color-text);
- text-decoration: none;
- letter-spacing: -0.02em;
- }
-
- nav .contact-btn {
- color: var(--color-accent);
- text-decoration: none;
- font-weight: 600;
- font-size: 0.9rem;
- border: 1px solid var(--color-accent);
- padding: 8px 16px;
- border-radius: 20px;
- transition: all 0.3s ease;
- }
-
- nav .contact-btn:hover {
- background-color: var(--color-accent);
- color: var(--color-bg);
- }
-
- /* Hero Section */
- .hero {
- text-align: center;
- padding: calc(var(--spacing-unit) * 3) 0;
- margin-bottom: calc(var(--spacing-unit) * 2);
- }
-
- .hero h1 {
- font-size: 2.5rem;
- font-weight: 700;
- margin-bottom: var(--spacing-unit);
- letter-spacing: -0.03em;
- background: linear-gradient(135deg, #fff 0%, #86868b 100%);
- -webkit-background-clip: text;
- -webkit-text-fill-color: transparent;
- }
-
- .hero p {
- color: var(--color-text-muted);
- font-size: 1.1rem;
- max-width: 600px;
- margin: 0 auto;
- }
-
- /* Review Cards / Info Cards */
- .card-grid {
- display: grid;
- grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
- gap: calc(var(--spacing-unit) * 1.5);
- margin-bottom: calc(var(--spacing-unit) * 3);
- }
-
- .review-card {
- background: rgba(255, 255, 255, 0.03);
- border: 1px solid var(--color-border);
- border-radius: var(--border-radius);
- padding: calc(var(--spacing-unit) * 1.5);
- transition: transform 0.3s ease, border-color 0.3s ease;
- }
-
- .review-card:hover {
- border-color: var(--color-accent);
- transform: translateY(-2px);
- }
-
- .review-card h2 {
- font-size: 1.3rem;
- font-weight: 600;
- margin-bottom: 12px;
- color: var(--color-text);
- }
-
- .review-card .meta {
- font-size: 0.85rem;
- color: var(--color-accent);
- margin-bottom: 16px;
- text-transform: uppercase;
- letter-spacing: 0.05em;
- }
-
- .review-card p {
- color: var(--color-text-muted);
- font-size: 0.95rem;
+ font-family: 'Pretendard', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+ background-color: #191713;
+ color: #f2eee6;
  line-height: 1.7;
+ font-weight: 350;
+ letter-spacing: 0.01em;
+ word-break: break-word;
  }
 
- /* Content Section */
- .content-section {
- margin-bottom: calc(var(--spacing-unit) * 3);
- border-top: 1px solid var(--color-border);
- padding-top: calc(var(--spacing-unit) * 2);
+ /* ======================================
+ TYPOGRAPHY
+ ====================================== */
+ h1,
+ h2,
+ h3,
+ h4 {
+ font-weight: 400;
+ letter-spacing: -0.01em;
+ line-height: 1.2;
+ color: #f2eee6;
  }
 
- .content-section h3 {
- font-size: 1.5rem;
- margin-bottom: var(--spacing-unit);
- color: var(--color-text);
+ h1 {
+ font-size: clamp(2.4rem, 6vw, 4.2rem);
+ font-weight: 300;
+ letter-spacing: -0.02em;
+ line-height: 1.05;
  }
 
- .content-section p {
- margin-bottom: var(--spacing-unit);
- color: var(--color-text-muted);
+ h2 {
+ font-size: clamp(1.6rem, 3.5vw, 2.4rem);
+ font-weight: 350;
+ letter-spacing: -0.015em;
+ margin-bottom: 1.2rem;
+ border-bottom: 1px solid rgba(242, 238, 230, 0.08);
+ padding-bottom: 0.6rem;
  }
 
- /* Footer */
- .footer {
- border-top: 1px solid var(--color-border);
- padding: calc(var(--spacing-unit) * 2) 0;
- text-align: center;
- color: var(--color-text-muted);
- font-size: 0.85rem;
+ h3 {
+ font-size: clamp(1.1rem, 2vw, 1.4rem);
+ font-weight: 400;
+ letter-spacing: -0.01em;
+ margin-bottom: 0.8rem;
  }
 
- .footer a {
- color: var(--color-text-muted);
+ p {
+ margin-bottom: 1.2rem;
+ font-weight: 320;
+ color: rgba(242, 238, 230, 0.85);
+ font-size: clamp(0.95rem, 1.2vw, 1.05rem);
+ }
+
+ a {
+ color: #8a5a12;
  text-decoration: none;
- margin: 0 8px;
+ transition: opacity 0.2s;
  }
 
- /* Responsive */
+ a:hover {
+ opacity: 0.7;
+ }
+
+ strong {
+ font-weight: 500;
+ color: #f2eee6;
+ }
+
+ small,
+ .x-head-iehz {
+ font-size: 0.8rem;
+ letter-spacing: 0.04em;
+ text-transform: uppercase;
+ color: rgba(242, 238, 230, 0.45);
+ font-weight: 350;
+ }
+
+ hr {
+ border: none;
+ border-top: 1px solid rgba(242, 238, 230, 0.07);
+ margin: 2rem 0;
+ }
+
+ /* ======================================
+ LAYOUT — GRID SYSTEM
+ ====================================== */
+ .x-btn-xtze-12 {
+ display: grid;
+ grid-template-columns: repeat(12, 1fr);
+ gap: 24px 20px;
+ max-width: 1280px;
+ margin: 0 auto;
+ padding: 0 24px;
+ }
+
+ .k-card-9dgf-3 {
+ grid-column: span 3;
+ }
+ .k-card-9dgf-4 {
+ grid-column: span 4;
+ }
+ .k-card-9dgf-5 {
+ grid-column: span 5;
+ }
+ .k-card-9dgf-6 {
+ grid-column: span 6;
+ }
+ .k-card-9dgf-7 {
+ grid-column: span 7;
+ }
+ .k-card-9dgf-8 {
+ grid-column: span 8;
+ }
+ .k-card-9dgf-9 {
+ grid-column: span 9;
+ }
+ .k-card-9dgf-12 {
+ grid-column: span 12;
+ }
+
+ /* ======================================
+ TOP BAR
+ ====================================== */
+ .m-img-vuow {
+ position: fixed;
+ top: 0;
+ left: 0;
+ right: 0;
+ z-index: 100;
+ display: flex;
+ align-items: center;
+ justify-content: space-between;
+ padding: 0 28px;
+ height: 56px;
+ background: rgba(25, 23, 19, 0.85);
+ backdrop-filter: blur(12px);
+ -webkit-backdrop-filter: blur(12px);
+ border-bottom: 1px solid rgba(242, 238, 230, 0.06);
+ }
+
+ .m-img-vuow .r-btn-slcd-name {
+ font-size: 0.85rem;
+ font-weight: 400;
+ letter-spacing: 0.06em;
+ color: #f2eee6;
+ text-transform: uppercase;
+ }
+
+ .m-img-vuow .r-btn-slcd-name span {
+ color: #8a5a12;
+ }
+
+ .m-img-vuow nav ul {
+ display: flex;
+ gap: 28px;
+ list-style: none;
+ }
+
+ .m-img-vuow nav ul li a {
+ font-size: 0.75rem;
+ letter-spacing: 0.08em;
+ text-transform: uppercase;
+ color: rgba(242, 238, 230, 0.6);
+ font-weight: 350;
+ transition: color 0.25s;
+ }
+
+ .m-img-vuow nav ul li a:hover {
+ color: #f2eee6;
+ }
+
+ /* Hamburger (mobile) */
+ .x-main-l041 {
+ display: none;
+ flex-direction: column;
+ gap: 5px;
+ cursor: pointer;
+ background: none;
+ border: none;
+ padding: 6px 4px;
+ z-index: 110;
+ }
+
+ .x-main-l041 span {
+ display: block;
+ width: 24px;
+ height: 1px;
+ background: #f2eee6;
+ transition: transform 0.3s, opacity 0.3s;
+ }
+
+ .x-main-l041.active span:nth-child(1) {
+ transform: rotate(45deg) translate(4px, 4px);
+ }
+ .x-main-l041.active span:nth-child(2) {
+ opacity: 0;
+ }
+ .x-main-l041.active span:nth-child(3) {
+ transform: rotate(-45deg) translate(4px, -4px);
+ }
+
+ /* Overlay nav (mobile) */
+ .v-btn-ue39-nav {
+ position: fixed;
+ top: 0;
+ left: 0;
+ right: 0;
+ bottom: 0;
+ background: rgba(25, 23, 19, 0.97);
+ backdrop-filter: blur(20px);
+ -webkit-backdrop-filter: blur(20px);
+ z-index: 105;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ opacity: 0;
+ pointer-events: none;
+ transition: opacity 0.4s ease;
+ }
+
+ .v-btn-ue39-nav.open {
+ opacity: 1;
+ pointer-events: auto;
+ }
+
+ .v-btn-ue39-nav ul {
+ list-style: none;
+ text-align: center;
+ display: flex;
+ flex-direction: column;
+ gap: 32px;
+ }
+
+ .v-btn-ue39-nav ul li a {
+ font-size: 1.6rem;
+ font-weight: 300;
+ letter-spacing: 0.06em;
+ color: rgba(242, 238, 230, 0.7);
+ transition: color 0.3s;
+ }
+
+ .v-btn-ue39-nav ul li a:hover {
+ color: #f2eee6;
+ }
+
+ /* ======================================
+ HERO
+ ====================================== */
+ .x-top-jspz {
+ min-height: 100vh;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ text-align: center;
+ padding: 120px 24px 80px;
+ position: relative;
+ background: radial-gradient(ellipse at 30% 40%, rgba(138, 90, 18, 0.06) 0%, transparent 60%),
+ radial-gradient(ellipse at 70% 60%, rgba(242, 238, 230, 0.02) 0%, transparent 50%);
+ }
+
+ .x-top-jspz .x-top-jspz-inner {
+ max-width: 780px;
+ margin: 0 auto;
+ }
+
+ .x-top-jspz .x-top-jspz-inner .v-item-8gtq {
+ font-size: 0.7rem;
+ letter-spacing: 0.2em;
+ text-transform: uppercase;
+ color: rgba(242, 238, 230, 0.3);
+ margin-bottom: 1.6rem;
+ font-weight: 350;
+ }
+
+ .x-top-jspz .x-top-jspz-inner h1 {
+ margin-bottom: 1.6rem;
+ }
+
+ .x-top-jspz .x-top-jspz-inner .x-top-jspz-desc {
+ font-size: clamp(1rem, 1.8vw, 1.2rem);
+ color: rgba(242, 238, 230, 0.6);
+ font-weight: 300;
+ line-height: 1.7;
+ max-width: 600px;
+ margin: 0 auto 2rem;
+ }
+
+ .x-top-jspz .x-top-jspz-inner .x-top-jspz-meta {
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ gap: 16px;
+ font-size: 0.7rem;
+ letter-spacing: 0.08em;
+ color: rgba(242, 238, 230, 0.25);
+ text-transform: uppercase;
+ }
+
+ .x-top-jspz .x-top-jspz-inner .x-top-jspz-meta span {
+ display: inline-flex;
+ align-items: center;
+ gap: 6px;
+ }
+
+ .x-top-jspz .x-top-jspz-inner .x-top-jspz-meta .m-grid-nrkl-dot {
+ display: inline-block;
+ width: 4px;
+ height: 4px;
+ border-radius: 50%;
+ background: #8a5a12;
+ }
+
+ /* ======================================
+ SECTION — COMMON
+ ====================================== */
+ .r-img-tmx7 {
+ padding: 48px 0;
+ position: relative;
+ }
+
+ .r-img-tmx7 .r-img-tmx7-rule {
+ border: none;
+ border-top: 1px solid rgba(242, 238, 230, 0.05);
+ margin: 0 0 48px 0;
+ }
+
+ /* Glassmorphism card */
+ .n-main-u9d6-card {
+ background: rgba(255, 255, 255, 0.02);
+ backdrop-filter: blur(8px);
+ -webkit-backdrop-filter: blur(8px);
+ border-radius: 24px;
+ padding: 28px 24px;
+ border: 1px solid rgba(242, 238, 230, 0.04);
+ box-shadow: 0 1px 3px rgba(0, 0, 0, 0.01), 0 1px 2px rgba(0, 0, 0, 0.005);
+ transition: background 0.3s;
+ }
+
+ .n-main-u9d6-card:hover {
+ background: rgba(255, 255, 255, 0.035);
+ }
+
+ .n-main-u9d6-card .n-grid-e3hv-label {
+ font-size: 0.65rem;
+ letter-spacing: 0.15em;
+ text-transform: uppercase;
+ color: #8a5a12;
+ font-weight: 400;
+ margin-bottom: 0.6rem;
+ }
+
+ /* Accent underline */
+ .m-grid-nrkl-line {
+ display: block;
+ width: 40px;
+ height: 1px;
+ background: #8a5a12;
+ margin: 1rem 0 1.2rem 0;
+ }
+
+ /* ======================================
+ FAQ SECTION
+ ====================================== */
+ .x-ico-c1u8-item {
+ border-bottom: 1px solid rgba(242, 238, 230, 0.05);
+ padding: 1.4rem 0;
+ }
+
+ .x-ico-c1u8-item:last-child {
+ border-bottom: none;
+ }
+
+ .x-ico-c1u8-item .x-ico-c1u8-q {
+ font-size: 1.05rem;
+ font-weight: 400;
+ color: #f2eee6;
+ margin-bottom: 0.6rem;
+ display: flex;
+ align-items: flex-start;
+ gap: 10px;
+ }
+
+ .x-ico-c1u8-item .x-ico-c1u8-q::before {
+ content: "Q.";
+ color: #8a5a12;
+ font-weight: 450;
+ font-size: 0.8rem;
+ letter-spacing: 0.05em;
+ flex-shrink: 0;
+ margin-top: 2px;
+ }
+
+ .x-ico-c1u8-item .x-ico-c1u8-a {
+ color: rgba(242, 238, 230, 0.65);
+ font-weight: 320;
+ font-size: 0.95rem;
+ padding-left: 1.8rem;
+ }
+
+ .x-ico-c1u8-item .x-ico-c1u8-a::before {
+ content: "A.";
+ color: rgba(242, 238, 230, 0.2);
+ font-weight: 350;
+ font-size: 0.75rem;
+ letter-spacing: 0.05em;
+ margin-right: 6px;
+ }
+
+ /* ======================================
+ AUTHOR BIO
+ ====================================== */
+ .v-item-ec1b-bio {
+ display: flex;
+ align-items: center;
+ gap: 20px;
+ padding: 24px 0;
+ border-top: 1px solid rgba(242, 238, 230, 0.06);
+ margin-top: 24px;
+ }
+
+ .v-item-ec1b-bio .v-item-ec1b-avatar {
+ width: 52px;
+ height: 52px;
+ border-radius: 50%;
+ background: rgba(138, 90, 18, 0.15);
+ border: 1px solid rgba(138, 90, 18, 0.2);
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ font-size: 1.2rem;
+ color: #8a5a12;
+ font-weight: 300;
+ flex-shrink: 0;
+ }
+
+ .v-item-ec1b-bio .v-item-ec1b-info .v-item-ec1b-name {
+ font-size: 0.9rem;
+ font-weight: 400;
+ color: #f2eee6;
+ letter-spacing: 0.02em;
+ }
+
+ .v-item-ec1b-bio .v-item-ec1b-info .v-item-ec1b-desc {
+ font-size: 0.8rem;
+ color: rgba(242, 238, 230, 0.5);
+ font-weight: 320;
+ margin-top: 2px;
+ }
+
+ /* ======================================
+ FOOTER
+ ====================================== */
+ .x-foot-gt05 {
+ border-top: 1px solid rgba(242, 238, 230, 0.05);
+ padding: 32px 24px;
+ text-align: center;
+ font-size: 0.7rem;
+ color: rgba(242, 238, 230, 0.2);
+ letter-spacing: 0.06em;
+ text-transform: uppercase;
+ font-weight: 320;
+ }
+
+ /* ======================================
+ DECORATIVE ELEMENTS
+ ====================================== */
+ .m-grid-nrkl-rule-left {
+ width: 60px;
+ height: 1px;
+ background: #8a5a12;
+ margin: 1.2rem 0 1.6rem 0;
+ }
+
+ .n-side-gvph-grid {
+ display: grid;
+ grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+ gap: 16px;
+ margin: 1.6rem 0;
+ }
+
+ .n-side-gvph-item {
+ padding: 12px 0;
+ border-bottom: 1px solid rgba(242, 238, 230, 0.04);
+ }
+
+ .n-side-gvph-item .n-side-gvph-num {
+ font-size: 1.6rem;
+ font-weight: 300;
+ color: #8a5a12;
+ letter-spacing: -0.01em;
+ }
+
+ .n-side-gvph-item .n-side-gvph-label {
+ font-size: 0.7rem;
+ text-transform: uppercase;
+ letter-spacing: 0.06em;
+ color: rgba(242, 238, 230, 0.35);
+ font-weight: 350;
+ }
+
+ /* Pull quote style */
+ .x-foot-adhv-quote {
+ font-size: clamp(1.2rem, 2.5vw, 1.6rem);
+ font-weight: 300;
+ line-height: 1.5;
+ color: rgba(242, 238, 230, 0.7);
+ padding: 1.6rem 0 1.6rem 2rem;
+ border-left: 2px solid #8a5a12;
+ margin: 1.6rem 0;
+ font-style: italic;
+ }
+
+ .x-foot-adhv-quote .t-grid-es48-source {
+ display: block;
+ font-size: 0.7rem;
+ font-style: normal;
+ letter-spacing: 0.06em;
+ color: rgba(242, 238, 230, 0.25);
+ margin-top: 0.6rem;
+ text-transform: uppercase;
+ }
+
+ /* ======================================
+ RESPONSIVE
+ ====================================== */
  @media (max-width: 768px) {
- .hero h1 {
- font-size: 2rem;
+ .m-img-vuow nav ul {
+ display: none;
  }
- 
- .container {
- padding: 0 20px;
+
+ .x-main-l041 {
+ display: flex;
  }
- 
- .card-grid {
- grid-template-columns: 1fr;
+
+ .x-btn-xtze-12 {
+ padding: 0 16px;
+ gap: 16px;
  }
+
+ .k-card-9dgf-3,
+ .k-card-9dgf-4,
+ .k-card-9dgf-5,
+ .k-card-9dgf-6,
+ .k-card-9dgf-7,
+ .k-card-9dgf-8,
+ .k-card-9dgf-9,
+ .k-card-9dgf-12 {
+ grid-column: span 12;
+ }
+
+ .r-img-tmx7 {
+ padding: 24px 0;
+ }
+
+ .x-top-jspz {
+ padding: 100px 16px 60px;
+ min-height: 92vh;
+ }
+
+ .n-main-u9d6-card {
+ padding: 20px 16px;
+ border-radius: 18px;
+ }
+
+ .v-item-ec1b-bio {
+ flex-direction: column;
+ text-align: center;
+ gap: 12px;
+ }
+
+ .x-foot-adhv-quote {
+ padding-left: 1.2rem;
+ font-size: 1.1rem;
+ }
+
+ .x-ico-c1u8-item .x-ico-c1u8-a {
+ padding-left: 0.8rem;
+ }
+
+ .n-side-gvph-grid {
+ grid-template-columns: repeat(2, 1fr);
+ }
+ }
+
+ @media (max-width: 480px) {
+ .x-top-jspz .x-top-jspz-inner .x-top-jspz-meta {
+ flex-direction: column;
+ gap: 6px;
+ }
+
+ .m-img-vuow {
+ padding: 0 16px;
+ height: 48px;
+ }
+
+ .m-img-vuow .r-btn-slcd-name {
+ font-size: 0.75rem;
+ }
+ }
+
+ /* ======================================
+ UTILITY
+ ====================================== */
+ .n-box-cxhd-1 {
+ margin-top: 1rem;
+ }
+ .n-box-cxhd-2 {
+ margin-top: 2rem;
+ }
+ .m-wrap-vt4d-1 {
+ margin-bottom: 1rem;
+ }
+ .m-wrap-vt4d-2 {
+ margin-bottom: 2rem;
+ }
+
+ .v-body-p43k-accent {
+ color: #8a5a12;
+ }
+
+ .v-body-p43k-muted {
+ color: rgba(242, 238, 230, 0.4);
+ }
+
+ .n-body-w19j {
+ list-style: none;
+ padding: 0;
+ }
+
+ .n-body-w19j li {
+ padding: 0.5rem 0;
+ padding-left: 1.2rem;
+ position: relative;
+ color: rgba(242, 238, 230, 0.75);
+ font-weight: 320;
+ font-size: 0.95rem;
+ border-bottom: 1px solid rgba(242, 238, 230, 0.03);
+ }
+
+ .n-body-w19j li::before {
+ content: "—";
+ position: absolute;
+ left: 0;
+ color: #8a5a12;
+ opacity: 0.5;
+ }
+
+ .m-box-21l6-wrap {
+ overflow-x: auto;
+ margin: 1.4rem 0;
+ }
+
+ .m-box-21l6-wrap table {
+ width: 100%;
+ border-collapse: collapse;
+ font-size: 0.9rem;
+ }
+
+ .m-box-21l6-wrap table th {
+ text-align: left;
+ padding: 0.8rem 0.6rem 0.6rem 0;
+ font-weight: 400;
+ letter-spacing: 0.04em;
+ color: #f2eee6;
+ font-size: 0.75rem;
+ text-transform: uppercase;
+ border-bottom: 1px solid rgba(242, 238, 230, 0.06);
+ }
+
+ .m-box-21l6-wrap table td {
+ padding: 0.7rem 0.6rem 0.7rem 0;
+ border-bottom: 1px solid rgba(242, 238, 230, 0.03);
+ color: rgba(242, 238, 230, 0.7);
+ font-weight: 320;
+ }
+
+ .m-box-21l6-wrap table td:first-child {
+ color: #f2eee6;
+ font-weight: 380;
+ }
+
+ /* Image placeholder */
+ .k-head-sm24-placeholder {
+ width: 100%;
+ height: 120px;
+ background: rgba(255, 255, 255, 0.02);
+ border-radius: 24px;
+ border: 1px solid rgba(242, 238, 230, 0.04);
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ color: rgba(242, 238, 230, 0.08);
+ font-size: 0.65rem;
+ letter-spacing: 0.06em;
+ text-transform: uppercase;
+ margin: 1rem 0;
+ overflow: hidden;
+ }
+
+ .k-head-sm24-placeholder img {
+ width: 100%;
+ height: 100%;
+ object-fit: cover;
+ opacity: 0.15;
  }
  </style>
   <style data-post-index-reader-style="true">
@@ -197,52 +739,43 @@ nav.pager, nav.post-pager, nav[data-site-documents="true"] { display:flex !impor
 nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:6px 10px; color:inherit; }
 :where(main, article, .content) :where(img), :where(body) > :where(img) { max-width:100%; height:auto; }
 </style>
-  <meta property="og:title" content="글 목록 · 강서 화곡 셔츠룸 비교 안내">
-  <meta property="og:description" content="강서 화곡 셔츠룸 비교 안내에 올라온 글 목록입니다.">
+  <meta property="og:title" content="글 목록 · 동네 카페에서 작업하기">
+  <meta property="og:description" content="동네 카페에서 작업하기에 올라온 글 목록입니다.">
   <meta property="og:url" content="https://gongdeok-massage-note.mapo-shirts-connect.xyz/posts.html">
   <meta property="og:type" content="website">
   <meta name="twitter:card" content="summary">
 </head>
 <body>
   <div class="container">
-    <header class="hero">
- <div class="container">
- <h1>강서 화곡 셔츠룸 비교 데이터</h1>
- <p>강서구 화곡동 일대 주요 업체의 서비스 퀄리티, 가격 투명성, 그리고 접근성을 데이터 기반으로 분석한 상세 정보입니다.</p>
- </div>
+    <header class="m-img-vuow">
+ <div class="r-btn-slcd-name">공덕<span>·</span>마사지</div>
+ <nav id="x-card-hn5u-desktop">
+ <ul id="x-card-hn5u-list">
+ <li style="order:3"><a href="#approach">접근법</a></li>
+ <li style="order:1"><a href="#conditions">고정조건</a></li>
+ <li style="order:4"><a href="#boundaries">경계질문</a></li>
+ <li style="order:2"><a href="#organize">정리방법</a></li>
+ <li style="order:5"><a href="#faq">FAQ</a></li>
+ </ul>
+ </nav>
+ <button class="x-main-l041" id="x-main-l041-btn" aria-label="메뉴 열기">
+ <span></span>
+ <span></span>
+ <span></span>
+ </button>
  </header>
     <main>
       <h1>글 목록</h1>
-      <p>전체 7개</p>
-      <nav data-site-documents="true" aria-label="사이트 문서" style="display:flex;flex-wrap:wrap;gap:12px;padding:16px 0"><a href="about.html">강서 화곡 셔츠룸 비교 데이터</a><a href="blog.html">화곡 셔츠룸의 가격보다 중요한 비용 분석과 시스템의 실체</a></nav>
+      <p>전체 2개</p>
+      <nav data-site-documents="true" aria-label="사이트 문서" style="display:flex;flex-wrap:wrap;gap:12px;padding:16px 0"><a href="about.html">공덕 마사지 정보</a><a href="blog.html">공덕 마사지 추천 가이드 — 비교 선택을 위한 조건별 접근법</a></nav>
       <ul class="post-list">
       <li class="post-item">
-        <a class="post-item__link" href="posts/gemini-coverage-20260719-0097.html">강서 화곡 셔츠룸 비교 마포 홍대 로컬 럭셔리 밤문화 가이드</a>
-        <p class="post-item__summary">지난 주말 서울의 중심가인 홍대 입구를 방문한 직장인 김 씨는 지인들과의 모임 장소를 조율하느라 큰 애를 먹었습니다. 그는 최근 유행하는 강서 화곡 셔츠룸 비교 관련 게시글을 검색하며 트렌드를 쫓았</p>
+        <a class="post-item__link" href="posts/gemini-coverage-20260731-0036.html">공덕 마사지 추천 가이드 선택 기준 안내</a>
+        <p class="post-item__summary">공덕 지역은 교통이 편리하고 직장인 유동 인구가 많아 피로 회복과 건강 관리를 위해 마사지를 찾는 수요가 높습니다. 마사지는 지친 신체의 근육 긴장을 완화하고 마음의 안정을 돕는 효과적인 휴식 방법</p>
       </li>
       <li class="post-item">
-        <a class="post-item__link" href="posts/gemini-coverage-20260719-0098.html">강서구 화곡 셔츠룸 비교를 위한 합리적인 선택 기준 안내</a>
-        <p class="post-item__summary">강서구 화곡 일대에서 셔츠룸을 찾을 때는 한두 군데만 살펴보기가 어렵다. 같은 셔츠룸이라도 룸 구성, 음료 라인업, 주차 환경, 예약 방식까지 차이가 크기 때문에 비교 없이 선택하면 첫인상과 비용 </p>
-      </li>
-      <li class="post-item">
-        <a class="post-item__link" href="posts/gemini-coverage-20260719-0099.html">성공적인 오프라인 바이럴 효과를 내는 방법</a>
-        <p class="post-item__summary">성공적인 오프라인 바이럴 효과를 도출하기 위해서는 잠재 고객의 명확한 연령대 분석, 지역적 유대감 형성, 그리고 신뢰도 높은 피드백 확보라는 조건이 동시에 만족되어야 합니다. 강서 화곡 셔츠룸 비교</p>
-      </li>
-      <li class="post-item">
-        <a class="post-item__link" href="posts/gemini-coverage-20260719-0100.html">강서 화곡 셔츠룸 비교 4-에이전트 루프 자동화 프로그램 코딩 스쿨</a>
-        <p class="post-item__summary">여러분은 과연 어떤 지표와 요건을 바탕으로 상권이나 비즈니스 파트너의 등급을 구별하고 계십니까? 흔히 강서 화곡 셔츠룸 비교 관련 키워드를 찾아보는 것에서 상권 조사를 시작하지만 실체적인 서비스 품</p>
-      </li>
-      <li class="post-item">
-        <a class="post-item__link" href="posts/gemini-coverage-20260719-0104.html">강서 화곡 셔츠룸 비교 및 마포 단체 회식 대형 룸 가격 정보</a>
-        <p class="post-item__summary">대규모 인원이 함께 이동하는 모임을 계획할 때는 강서 화곡 셔츠룸 비교 정보만큼이나 인접 상권의 회식 장소 편의성도 면밀히 검토해야 합니다. 특히 여러 사람이 동시에 움직이는 비즈니스 성격의 행사에</p>
-      </li>
-      <li class="post-item">
-        <a class="post-item__link" href="posts/gemini-coverage-20260719-0105.html">강서 화곡 셔츠룸 비교 및 마포 홍대 단체 가라오케 예약 가이드</a>
-        <p class="post-item__summary">얼마 전 동창회 총무를 맡은 삼십 대 직장인 김 씨는 강서 화곡 셔츠룸 비교 사이트만 참고하여 모임 장소를 정했다가 주차 공간 협소로 큰 곤역을 치렀습니다. 넓은 주차 공간과 이동 동선을 미처 확인</p>
-      </li>
-      <li class="post-item">
-        <a class="post-item__link" href="posts/gemini-coverage-20260719-0106.html">강서구 화곡 셔츠룸 비교를 위한 선택 기준 안내</a>
-        <p class="post-item__summary">강서구 화곡一带에는 셔츠룸을 표방하는 업소가 여러 곳 있어, 사전에 기준을 정해두지 않으면 선택이 쉽지 않다. 정해진 업소 이름이나 연락처를 여기서 단정적으로 적을 수는 없으므로, 손님 본인이 직접</p>
+        <a class="post-item__link" href="posts/gemini-coverage-20260731-0045.html">공덕 마사지 추천 가이드</a>
+        <p class="post-item__summary">서울 마포구 공덕동 일대는 교통의 요충지이자 수많은 직장인과 지역 주민이 왕래하는 중심 상권으로 자리 잡고 있습니다. 업무 피로 해소와 힐링을 위해 마사지 샵을 찾는 수요가 지속적으로 증가함에 따라</p>
       </li>
       </ul>
 

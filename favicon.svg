@@ -1,5 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img">
-  <title>강서 화곡 셔츠룸 비교</title>
-  <rect width="64" height="64" rx="12" fill="hsl(72 73% 39%)"/>
-  <g transform="rotate(180 32 32)"><g fill="none" stroke="hsl(72 24% 96%)" stroke-width="6" stroke-linecap="round"><path d="M32 14a18 18 0 0 1 18 18"/><path d="M32 50a18 18 0 0 1-18-18"/></g><path d="M50 32a18 18 0 0 1-18 18" fill="none" stroke="hsl(188 68% 68%)" stroke-width="6" stroke-linecap="round"/></g>
+  <title>rz-gangseo-compare</title>
+  <rect width="64" height="64" rx="10" fill="hsl(243 72% 38%)"/>
+  <path d="M64 0v26L38 0Z" fill="hsl(15 68% 61%)" opacity="0.16"/>
+  <g transform="rotate(0 32 32)"><path d="M32 14 52 48H12Z" fill="none" stroke="hsl(243 24% 96%)" stroke-width="8" stroke-linejoin="round"/><path d="M32 30 41 46H23Z" fill="hsl(15 68% 61%)"/></g>
 </svg>
